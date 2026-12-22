@@ -141,11 +141,12 @@ function App() {
 
           <div className="form-group">
             <label>Address</label>
-            <textarea
+            <input
+              type="text"
               name="address"
               value={formData.address}
               onChange={handleChange}
-            ></textarea>
+            />
             {errors.address && <p className="error">{errors.address}</p>}
           </div>
 
